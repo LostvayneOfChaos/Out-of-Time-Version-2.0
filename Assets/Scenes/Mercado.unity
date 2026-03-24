@@ -203652,6 +203652,8 @@ MonoBehaviour:
   _maxHealth: 100
   _healObjetctHeal: 20
   _inmunityDuration: 0.5
+  _currentHealth: 0
+  _healObjectQuantity: 0
 --- !u!114 &1324439918
 MonoBehaviour:
   m_ObjectHideFlags: 0
